@@ -1,0 +1,15 @@
+# виртуальное окружение
+venv/
+
+# кэш Python
+__pycache__/
+*.pyc
+
+# секреты и конфиги
+.env
+service_account.json
+
+
+# прочее
+.idea/
+.vscode/
